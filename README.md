@@ -11,6 +11,7 @@ extensao/
 ├── 2025-1/    # Infográfico 2025-1 (primeiro semestre do processo)
 ├── 2025-2/    # Infográfico 2025-2
 ├── 2026-1/    # Infográfico 2026-1
+├── 2026-2/    # Infográfico 2026-2
 └── ...
 ```
 
@@ -22,7 +23,8 @@ Cada semestre possui um `index.html` com o infográfico (visualizável pelo GitH
 |---|---|---|
 | **2025-1** | [Ver infográfico](https://ozp.github.io/unip-psicologia-araraquara/extensao/2025-1/) | 42 atividades · 202 estudantes · 3.470 pessoas impactadas |
 | **2025-2** | [Ver infográfico](https://ozp.github.io/unip-psicologia-araraquara/extensao/2025-2/) | 42 projetos · 171 estudantes · 3 eixos temáticos · 7 cidades · +3.500 pessoas impactadas |
-| **2026-1** | [Ver infográfico](https://ozp.github.io/unip-psicologia-araraquara/extensao/2026-1/) | 56 grupos · 259 estudantes · 5 turmas · 14.435 pessoas impactadas |
+| **2026-1** | [Ver infográfico](https://ozp.github.io/unip-psicologia-araraquara/extensao/2026-1/) | 56 grupos · 259 estudantes · 5 turmas · 13.898 pessoas impactadas |
+| **2026-2** | [Ver infográfico](https://ozp.github.io/unip-psicologia-araraquara/extensao/2026-2/) | 61 grupos · 269 estudantes · 7 turmas · 18.295 pessoas impactadas |
 
 ## Conteúdo típico do infográfico
 
